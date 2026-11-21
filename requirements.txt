@@ -1,0 +1,27 @@
+# MachineLearning2026 project environment
+# Verified against the project .venv using Python 3.13.5.
+
+# Notebook/runtime support
+ipykernel==7.4.0
+ipython==9.18.1
+
+# Data handling and visualization
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+
+# Exploration and statistical smoothing
+statsmodels==0.15.0
+
+# Classical machine-learning models and preprocessing
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+
+# Neural-network model
+torch==2.15.0
+
+# Optional tree-family models evaluated in TreeFamily.ipynb
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
